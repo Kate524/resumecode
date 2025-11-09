@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f0f0f0;
+    padding: 40px 20px;
+}
+
+/* Контейнер сайту */
+body > div {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+/* Основна інформація (права частина) */
+body > div > div:first-child {
+    flex: 1;
+    padding: 60px 50px;
+}
+
+/* Ліва частина (синя) */
+body > div > div:last-child {
+    width: 350px;
+    background-color: #1877F2;
+    color: white;
+    padding: 0;
+    padding-bottom: 40px;
+}
+
+/* Фото */
+body > div > div:last-child > img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 30px;
+}
+
+/* Контент в лівій колонці (крім фото) */
+body > div > div:last-child > div {
+    padding: 0 30px;
+}
+
+/* Заголовки */
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+
+h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #043EC2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+/* Слово "Резюме" - чорне */
+body > div > div:first-child > div:first-child h4 {
+    color: #000;
+}
+
+/* Заголовки в освіті та досвіді */
+body > div > div:first-child > div:nth-child(3) h4,
+body > div > div:first-child > div:nth-child(4) h4 {
+    font-size: 20px;
+    color: #043EC2;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+/* Факультет - чорний */
+body > div > div:first-child > div:nth-child(3) h4:nth-of-type(2) {
+    color: #000;
+    font-size: 16px;
+}
+
+/* Список досвіду роботи - синій колір */
+body > div > div:first-child > div:nth-child(4) ul li {
+    color: #043EC2;
+    font-weight: 500;
+}
+
+/* Текст */
+p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #3F3F3E;
+    margin-bottom: 10px;
+}
+
+/* Посилання */
+a {
+    color: #043EC2;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Списки в основній частині */
+body > div > div:first-child ol,
+body > div > div:first-child ul {
+    margin-left: 20px;
+    color: #3F3F3E;
+}
+
+body > div > div:first-child li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Списки в лівій частині */
+body > div > div:last-child ul {
+    list-style: none;
+    margin-left: 0;
+}
+
+body > div > div:last-child li {
+    margin-bottom: 12px;
+    padding-left: 20px;
+    position: relative;
+}
+
+body > div > div:last-child li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    font-size: 20px;
+}
+
+/* Контакти в лівій частині */
+body > div > div:last-child h3 {
+    color: white;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+body > div > div:last-child p {
+    color: white;
+    font-size: 13px;
+}
+
+body > div > div:last-child a {
+    color: white;
+}
+
+/* Перший заголовок h3 */
+body > div > div:first-child > div:first-child h3 {
+    margin-top: 0;
+}
+
+/* Відступи між секціями */
+body > div > div:first-child > div {
+    margin-bottom: 30px;
+}
+
+body > div > div:first-child > div:last-child {
+    margin-bottom: 0;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    body > div {
+        flex-direction: column;
+    }
+    
+    body > div > div:last-child {
+        width: 100%;
+    }
+    
+    h1 {
+        font-size: 36px;
+    }
+}
